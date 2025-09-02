@@ -1,0 +1,5 @@
+{
+  "name": "Metrology Mascot Generator",
+  "description": "An AI-powered application to generate unique, humanoid mascots for calibration and metrology software. Click the button to create a new mascot concept.",
+  "requestFramePermissions": []
+}
